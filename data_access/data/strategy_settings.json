@@ -1,0 +1,57 @@
+{
+  "active_strategy": "supertrend",
+  "strategy_params": {
+    "sma_crossover": {
+      "fast_period": 20,
+      "slow_period": 50
+    },
+    "ema_crossover": {
+      "fast_period": 12,
+      "slow_period": 26
+    },
+    "rsi_mean_reversion": {
+      "rsi_period": 14,
+      "oversold": 30.0,
+      "overbought": 70.0
+    },
+    "macd": {
+      "fast_period": 12,
+      "slow_period": 26,
+      "signal_period": 9
+    },
+    "bollinger_breakout": {
+      "period": 20,
+      "std_dev": 2.0
+    },
+    "donchian_turtle": {
+      "entry_period": 20,
+      "exit_period": 10
+    },
+    "supertrend": {
+      "atr_period": 10,
+      "multiplier": 3.0
+    },
+    "composite": {
+      "trend_weight": 30.0,
+      "momentum_weight": 30.0,
+      "volume_weight": 20.0,
+      "volatility_weight": 20.0,
+      "buy_threshold": 65.0,
+      "sell_threshold": 35.0
+    }
+  },
+  "filters": {
+    "adx": {
+      "enabled": false
+    },
+    "volume": {
+      "enabled": true
+    },
+    "atr": {
+      "enabled": true
+    },
+    "regime": {
+      "enabled": true
+    }
+  }
+}

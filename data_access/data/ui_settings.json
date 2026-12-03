@@ -1,0 +1,17 @@
+{
+  "user_mode": "beginner",
+  "active_preset": "cautious",
+  "onboarding_completed": true,
+  "tour_completed": false,
+  "checklist": {
+    "pick_market": true,
+    "first_scan": true,
+    "inspect_chart": true,
+    "practice_trade": true,
+    "run_backtest": true
+  },
+  "colorblind_mode": false,
+  "window_geometry": "1440x900+30+30",
+  "selected_market": "COMMODITIES_FOREX",
+  "selected_symbol": "SPY"
+}

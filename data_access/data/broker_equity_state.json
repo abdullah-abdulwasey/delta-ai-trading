@@ -1,0 +1,50 @@
+{
+  "simulation_US_STOCKS": {
+    "peak": 100000.0,
+    "last_equity": 100000.0,
+    "start_of_day_equity": 100000.0,
+    "start_of_day_date": "2026-12-03",
+    "consecutive_losses": 0,
+    "cooldown_until": "",
+    "today_trades_count": 0,
+    "trading_halted": false,
+    "halt_reason": "",
+    "last_updated": "2026-12-03T15:32:00"
+  },
+  "simulation_CRYPTO_247": {
+    "peak": 100000.0,
+    "last_equity": 100000.0,
+    "start_of_day_equity": 100000.0,
+    "start_of_day_date": "2026-12-03",
+    "consecutive_losses": 0,
+    "cooldown_until": "",
+    "today_trades_count": 0,
+    "trading_halted": false,
+    "halt_reason": "",
+    "last_updated": "2026-12-03T15:32:00"
+  },
+  "simulation_INDIA_NSE": {
+    "peak": 1000000.0,
+    "last_equity": 1000000.0,
+    "start_of_day_equity": 1000000.0,
+    "start_of_day_date": "2026-12-03",
+    "consecutive_losses": 0,
+    "cooldown_until": "",
+    "today_trades_count": 0,
+    "trading_halted": false,
+    "halt_reason": "",
+    "last_updated": "2026-12-03T15:32:00"
+  },
+  "simulation_COMMODITIES_FOREX": {
+    "peak": 100000.0,
+    "last_equity": 100000.0,
+    "start_of_day_equity": 100000.0,
+    "start_of_day_date": "2026-12-03",
+    "consecutive_losses": 0,
+    "cooldown_until": "",
+    "today_trades_count": 0,
+    "trading_halted": false,
+    "halt_reason": "",
+    "last_updated": "2026-12-03T15:32:00"
+  }
+}

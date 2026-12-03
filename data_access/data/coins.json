@@ -1,0 +1,16 @@
+[
+  {
+    "coin_id": "bitcoin",
+    "symbol": "BTC",
+    "realized_pnl": 0.0,
+    "price_change": 0.0,
+    "prices": []
+  },
+  {
+    "coin_id": "ethereum",
+    "symbol": "ETH",
+    "realized_pnl": 0.0,
+    "price_change": 0.0,
+    "prices": []
+  }
+]
